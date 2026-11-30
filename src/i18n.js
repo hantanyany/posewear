@@ -855,7 +855,7 @@
     "Qwen-Image 编辑": ["Qwen-Image Edit","Qwen-Image 編集","Qwen-Image Chỉnh sửa","Qwen-Image Düzenleme"],
     "Gemini 中转": ["Gemini Relay","Gemini 中継","Gemini Trung chuyển","Gemini Aktarıcı"],
     "本机网关": ["Local Gateway","ローカルゲートウェイ","Cổng cục bộ","Yerel Ağ Geçidi"],
-    "v1.5.1：工作台升级无限空间画布（拖拽缩放、可注入提示词的便签与语义连线），新增多图同屏对比、三阶明度与剪影检查、造型方案与最新生图模型。": ["v1.5.1: Upgraded Studio to an Infinite Spatial Canvas (drag, zoom, prompt-linked sticky notes & semantic wires), plus Side-by-Side Compare, 3-tone Notan & Silhouette check, Studio Recipes, and latest image models.","v1.5.1：スタジオを無限キャンバス化（ドラッグ・ズーム・プロンプト連動付箋・セマンティック配線）。最大4枚比較、3階調明度＆シルエット確認、レシピ保存、最新モデル対応も追加。","v1.5.1: Nâng cấp Studio thành Bảng vẽ Không gian Vô hạn (kéo thả, thu phóng, ghi chú nối prompt & dây dẫn ngữ nghĩa), thêm So sánh song song, kiểm tra sắc độ 3 bậc & bóng dáng, Công thức phối đồ và mô hình mới nhất.","v1.5.1: Stüdyo Sonsuz Uzamsal Tuvale yükseltildi (sürükleme, yakınlaştırma, istem bağlantılı yapışkan notlar ve semantik kablolar); Yan Yana Karşılaştırma, 3 ton Notan ve silüet kontrolü, Stüdyo Tarifleri ve en yeni modeller eklendi."],
+    "v1.5.2：工作台升级无限空间画布，新增独立发型/场景素材区（支持上传参考图）、多图同屏对比、三阶明度与剪影检查、造型方案与最新生图模型。": ["v1.5.2: Upgraded Studio to an Infinite Spatial Canvas with dedicated Hair & Scene upload slots, Side-by-Side Compare, 3-tone Notan & Silhouette check, Studio Recipes, and latest image models.","v1.5.2：スタジオを無限キャンバス化し、独立した髪型／背景アップロード枠、最大4枚比較、3階調明度＆シルエット確認、レシピ保存、最新モデル対応を追加。","v1.5.2: Nâng cấp Studio thành Bảng vẽ Không gian Vô hạn, thêm khu vực kiểu tóc/bối cảnh riêng (hỗ trợ tải ảnh), So sánh song song, sắc độ 3 bậc & bóng dáng, Công thức phối đồ và mô hình mới nhất.","v1.5.2: Stüdyo Sonsuz Uzamsal Tuvale yükseltildi; ayrı saç/sahne yükleme alanları, Yan Yana Karşılaştırma, 3 ton Notan ve silüet kontrolü, Stüdyo Tarifleri ve en yeni modeller eklendi."],
     "画布工具": ["Canvas tools","キャンバスツール","Công cụ bảng vẽ","Tuval araçları"],
     "画布缩放与视图": ["Canvas zoom and view","キャンバスズームと表示","Thu phóng & góc nhìn","Tuval yakınlaştırma ve görünüm"],
     "在画布添加导演便签（双击空白处也可添加）": ["Add an art-direction sticky note (or double-click canvas)","アートディレクション付箋を追加（空白ダブルクリックでも追加）","Thêm ghi chú đạo diễn (hoặc nhấp đúp vùng trống)","Sanat yönetimi notu ekle (veya boş tuvale çift tıkla)"],
@@ -897,6 +897,16 @@
     "退出专注画布": ["Exit Zen focus canvas","集中フルキャンバスを終了","Thoát chế độ tập trung bảng vẽ","Odak tam ekran tuvalden çık"],
     "下载成品": ["Download image","画像をダウンロード","Tải ảnh về","Görseli indir"],
     "导入失败：文件中没有有效的方案": ["Import failed: no valid recipes found in file","読み込みに失敗しました：有効なレシピがありません","Nhập thất bại: không có công thức hợp lệ trong tệp","İçe aktarma başarısız: dosyada geçerli tarif bulunamadı"],
+    "选择发型": ["Choose a hairstyle","髪型を選ぶ","Chọn kiểu tóc","Saç stili seç"],
+    "选择场景": ["Choose a scene","背景を選ぶ","Chọn bối cảnh","Sahne seç"],
+    "从发型库选": ["From hair library","髪型集から選ぶ","Chọn từ thư viện tóc","Saç kitaplığından seç"],
+    "从场景库选": ["From scene library","背景集から選ぶ","Chọn từ thư viện bối cảnh","Sahne kitaplığından seç"],
+    "上传发型图": ["Upload a hairstyle photo","髪型画像をアップロード","Tải ảnh kiểu tóc","Saç stili görseli yükle"],
+    "上传场景图": ["Upload a scene photo","背景画像をアップロード","Tải ảnh bối cảnh","Sahne görseli yükle"],
+    "最多 2 张发型参考图": ["Choose up to 2 hairstyle reference images","髪型の参考画像は最大2枚です","Chọn tối đa 2 ảnh tham chiếu kiểu tóc","En fazla 2 saç stili referans görseli seçin"],
+    "最多 2 张场景参考图": ["Choose up to 2 scene reference images","背景の参考画像は最大2枚です","Chọn tối đa 2 ảnh tham chiếu bối cảnh","En fazla 2 sahne referans görseli seçin"],
+    "无法读取发型图": ["Could not read hairstyle image","髪型画像を読み込めませんでした","Không đọc được ảnh kiểu tóc","Saç stili görseli okunamadı"],
+    "无法读取场景图": ["Could not read scene image","背景画像を読み込めませんでした","Không đọc được ảnh bối cảnh","Sahne görseli okunamadı"],
   };
 
   const formats = [
